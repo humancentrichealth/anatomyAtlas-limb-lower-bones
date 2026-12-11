@@ -1,0 +1,722 @@
+{
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseIri": "https://creativecommons.org/licenses/by-nc-nd/4.0/",
+  "assetId": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2",
+  "job": "LIMB-LOWER-BONES",
+  "producer": "w73-p7-limb-lower-femur-tibia-fibula",
+  "memberKey": "outputs/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+  "sourceMemberKey": "outputs/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+  "indexedFiles": {
+    "leaf": {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "sha256": "4178f3763541d580c633fc55ebdef2872293ca99121d05c080803bfac63954b0",
+      "bytes": 707968
+    },
+    "field": {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.sdfb",
+      "sha256": "7bf72bdf5921d48988e5db4f32acfc775cfa222a712980c2ac023ceee77bff97",
+      "bytes": 395200
+    },
+    "bundle": {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.hmc",
+      "sha256": "a6e44a09e5b23b4e127a1c14fbffdcf6fb28edef3b1d21b12538421b1812ece8",
+      "bytes": 17547998
+    },
+    "structureVault": {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "sha256": "7aa633f02431ee84e7917351a81c3f6372c5b5eefb49b6fc32254cb8fbed108d",
+      "bytes": 11467
+    },
+    "elementVault": {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/element.q42",
+      "sha256": "ee294b6ffeaf466810c2bde54cd3197c06576c04384527ec2d70fe9650e43972",
+      "bytes": 11467
+    }
+  },
+  "hmc": {
+    "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.hmc",
+    "sha256": "a6e44a09e5b23b4e127a1c14fbffdcf6fb28edef3b1d21b12538421b1812ece8",
+    "bytes": 17547998
+  },
+  "strictHmc": {
+    "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/strict/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.hmc",
+    "sha256": "a6e44a09e5b23b4e127a1c14fbffdcf6fb28edef3b1d21b12538421b1812ece8",
+    "bytes": 17547998
+  },
+  "reopenMatch": true,
+  "reviewedScope": [
+    "Complete representative female left femur, patella, tibia and fibula on one metric alignment chart. Two separate contained medullary corridors and a through-going proximal interosseous membrane aperture. Exact knee and crural planes plus registered cavity companions."
+  ],
+  "openScope": [
+    "The chart is synthetic. Cartilage, menisci, dynamic alignment, tissue mechanics, vascular patency, patient calibration, visitor acceptance and qualified clinical review remain open. The whole 56 sampling can alias thin cortex near oblique ends; separate geometric containment, clean planar picks and same-chart local signed controls establish the nominated marrow scope."
+  ],
+  "compartmentOccupancy": "osteological-medullary-canal-in-vivo-marrow-occupied",
+  "nativeTypedBoneParameters": {
+    "femur": {
+      "rigNode": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femur",
+      "cortical_bmd_mg_cm3": 1150.0,
+      "trabecular_bv_tv": 0.18000000715255737
+    },
+    "tibia": {
+      "rigNode": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibia",
+      "cortical_bmd_mg_cm3": 1150.0,
+      "trabecular_bv_tv": 0.18000000715255737
+    },
+    "fibula": {
+      "rigNode": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#fibula",
+      "cortical_bmd_mg_cm3": 1150.0,
+      "trabecular_bv_tv": 0.18000000715255737
+    },
+    "patella": {
+      "rigNode": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#patella",
+      "cortical_bmd_mg_cm3": 1150.0,
+      "trabecular_bv_tv": 0.18000000715255737
+    }
+  },
+  "rigLinkedBoneTeachingParameters": {
+    "values": {
+      "cortical_bmd_mg_cm3": "1150",
+      "trabecular_bv_tv": "0.18"
+    },
+    "claimBasis": "ModelAssumption",
+    "basis": "Synthetic teaching constants shared by the four rigid bone nodes. No patient measurement, scanner calibration, tissue-level simulation, or tissue-specific density classification.",
+    "nodes": [
+      "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femur",
+      "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibia",
+      "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#fibula",
+      "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#patella"
+    ]
+  },
+  "primary10D": {
+    "sha256": "4178f3763541d580c633fc55ebdef2872293ca99121d05c080803bfac63954b0",
+    "archetype_entity_id": "1c070bca952e1c055a4d680977dc7402",
+    "bytes": 707968,
+    "typed": {
+      "0x304": 1,
+      "0x305": 4,
+      "0x306": 1,
+      "0x307": 1
+    },
+    "section_types": {
+      "0x01": 295336,
+      "0x07": 154,
+      "0x08": 14946,
+      "0x0f": 448,
+      "0x10": 1440,
+      "0x12": 64,
+      "0x18": 395200
+    },
+    "has_sdfb": true,
+    "has_holo": true,
+    "has_cbld": true,
+    "has_aref": false,
+    "has_iovr": false,
+    "has_inst": false,
+    "has_skl2": true,
+    "holo_magic": "HOLO",
+    "sdfb_magic": "SDFB",
+    "cbld_magic": "CBLD",
+    "inline_mesh": true,
+    "mesh_vertex_count": 36912,
+    "mesh_triangle_count": 12304
+  },
+  "cavityIriGate": {
+    "passConfirmed": true,
+    "sections": {
+      "coronal-femoro-tibio-fibular-column-offset-medullary": {
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/native-typed-section/export/sections/coronal-femoro-tibio-fibular-column-offset-medullary.json",
+          "sha256": "600b566649fbb94834683cb42d336be4d34632e04e8fcd2943425772a622b72b",
+          "bytes": 1295
+        },
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/native-typed-rig-replay/export/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+          "sha256": "4178f3763541d580c633fc55ebdef2872293ca99121d05c080803bfac63954b0",
+          "bytes": 707968
+        },
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/release-native/medullary/export/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.sdfb",
+          "sha256": "7bf72bdf5921d48988e5db4f32acfc775cfa222a712980c2ac023ceee77bff97",
+          "bytes": 395200
+        },
+        "plane": [
+          0,
+          0,
+          1,
+          -0.0045
+        ],
+        "targetIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femoral-tibial-medullary-diaphyseal-canal-lumen",
+        "wallTriangles": 6570,
+        "lumenTriangles": 1976,
+        "closedNativeMeshSections": [
+          {
+            "centroidM": [
+              -0.002637063151111133,
+              0.28589085683429616,
+              0.0045
+            ],
+            "areaMm2": 4066.6609362355503
+          },
+          {
+            "centroidM": [
+              0.012122531622349823,
+              0.6619088916734801,
+              0.0045
+            ],
+            "areaMm2": 2985.3151191816
+          }
+        ],
+        "positiveFieldCaps": [
+          {
+            "areaM2": 0.004013387267422664,
+            "centroidM": [
+              -0.0026512767053652395,
+              0.28542719358649343,
+              0.004499999999999971
+            ],
+            "triangles": 1112
+          },
+          {
+            "areaM2": 0.002930458358130602,
+            "centroidM": [
+              0.012078385775691265,
+              0.6613022209777053,
+              0.004499999999999964
+            ],
+            "triangles": 864
+          }
+        ],
+        "multiplicityInterpretation": "Curved femoral bore can enter the plane twice; three-dimensional independence is tested separately."
+      },
+      "axial-crural-tibia-fibula-offset-coronal-membrane-window": {
+        "descriptor": {
+          "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/release-native/sections/export/sections/axial-crural-tibia-fibula-offset-coronal-membrane-window.json",
+          "sha256": "9b1e8a0ece0181d52d8e0779266f8583b9c3c77f2bb2fe5c8773bceebbdd5389",
+          "bytes": 1295
+        },
+        "source": {
+          "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/release-native/crural/export/crural-membrane.10d",
+          "sha256": "edd402ec2c3b11664714839fae6c780d2a9c23356a8f9440c36b62b0d0419cca",
+          "bytes": 1495168
+        },
+        "field": {
+          "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/release-native/crural/export/crural-membrane.sdfb",
+          "sha256": "7e4c085557f2088d2651ec7f8a1a78e1aefb04604844f9935bbea161482ea8e8",
+          "bytes": 1472320
+        },
+        "plane": [
+          0,
+          0,
+          1,
+          0.0004
+        ],
+        "targetIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibiofibular-crural-interosseous-space-lumen",
+        "wallTriangles": 37110,
+        "lumenTriangles": 4692,
+        "closedNativeMeshSections": [
+          {
+            "centroidM": [
+              0.027099962260587005,
+              0.38099994966643785,
+              -0.0004
+            ],
+            "areaMm2": 155.08322096975002
+          }
+        ],
+        "positiveFieldCaps": [
+          {
+            "areaM2": 0.00015487310515268778,
+            "centroidM": [
+              0.02709996183364073,
+              0.38100002734207217,
+              -0.00040000000000002983
+            ],
+            "triangles": 4692
+          }
+        ],
+        "multiplicityInterpretation": "One bounded in-plane through-aperture."
+      }
+    },
+    "rig": [
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#alignment-rig",
+        "parentIri": null,
+        "parentIndex": 65535
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femur",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#alignment-rig",
+        "parentIndex": 0
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibia",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femur",
+        "parentIndex": 1
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#patella",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femur",
+        "parentIndex": 1
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#fibula",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibia",
+        "parentIndex": 2
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#interosseous-membrane",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibia",
+        "parentIndex": 2
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femoral-head",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femur",
+        "parentIndex": 1
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femoral-neck",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femur",
+        "parentIndex": 1
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#greater-trochanter",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femur",
+        "parentIndex": 1
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#lesser-trochanter",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femur",
+        "parentIndex": 1
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#linea-aspera",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femur",
+        "parentIndex": 1
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femoral-condyles",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femur",
+        "parentIndex": 1
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#intercondylar-notch",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femur",
+        "parentIndex": 1
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibial-plateau",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibia",
+        "parentIndex": 2
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibial-tuberosity",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibia",
+        "parentIndex": 2
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibial-anterior-crest",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibia",
+        "parentIndex": 2
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#medial-malleolus",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibia",
+        "parentIndex": 2
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#fibular-head",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#fibula",
+        "parentIndex": 4
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#fibular-shaft",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#fibula",
+        "parentIndex": 4
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#lateral-malleolus",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#fibula",
+        "parentIndex": 4
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#femoral-tibial-medullary-diaphyseal-canal-lumen",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#alignment-rig",
+        "parentIndex": 0
+      },
+      {
+        "nodeIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#tibiofibular-crural-interosseous-space-lumen",
+        "parentIri": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2#interosseous-membrane",
+        "parentIndex": 5
+      }
+    ]
+  },
+  "exactPlanes": {
+    "coronal-femoro-tibio-fibular-column": {
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/release-native/sections/export/diagnostics/coronal-femoro-tibio-fibular-column.json",
+        "sha256": "d0a65831bb8cc138b2683128a429bf8395b41f132b4878206fb91c143cbc20f6",
+        "bytes": 1274
+      },
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/release-native/diagnostic/export/tissue-control.10d",
+        "sha256": "5cd1503145acfda7b3d539103ede6ec8fca3576af318e2255a4fba14277742e4",
+        "bytes": 552512
+      },
+      "plane": [
+        0,
+        0,
+        1,
+        0
+      ],
+      "tissueTriangles": 6374,
+      "unassignedPositiveTriangles": 1862
+    },
+    "sagittal-patellofemoral-intercondylar": {
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/release-native/sections/export/diagnostics/sagittal-patellofemoral-intercondylar.json",
+        "sha256": "84806b8fdcef5c580aacff320bfc5700feac73b0de76cdbeb17d8ccd99bfe32b",
+        "bytes": 1273
+      },
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/release-native/diagnostic/export/tissue-control.10d",
+        "sha256": "5cd1503145acfda7b3d539103ede6ec8fca3576af318e2255a4fba14277742e4",
+        "bytes": 552512
+      },
+      "plane": [
+        1,
+        0,
+        0,
+        0
+      ],
+      "tissueTriangles": 3816,
+      "unassignedPositiveTriangles": 1116
+    },
+    "axial-crural-tibia-fibula": {
+      "descriptor": {
+        "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/release-native/sections/export/diagnostics/axial-crural-tibia-fibula.json",
+        "sha256": "3b20f3db8632023f8dffc0f7206b1749449e6fa0c2b0dfbb9402541fd28be076",
+        "bytes": 1274
+      },
+      "source": {
+        "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/release-native/diagnostic/export/tissue-control.10d",
+        "sha256": "5cd1503145acfda7b3d539103ede6ec8fca3576af318e2255a4fba14277742e4",
+        "bytes": 552512
+      },
+      "plane": [
+        0,
+        1,
+        0,
+        -0.381
+      ],
+      "tissueTriangles": 2030,
+      "unassignedPositiveTriangles": 442
+    }
+  },
+  "morphologyCompanions": {
+    "coronal-femoro-tibio-fibular-column": {
+      "rule": "9a",
+      "companion": "coronal-femoro-tibio-fibular-column-offset-medullary",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "offsetDeltaMm": 4.5,
+      "reason": "Offset eliminates the intersecting membrane aperture from the aggregate marrow cut."
+    },
+    "axial-crural-tibia-fibula": {
+      "rule": "9d",
+      "companion": "axial-crural-tibia-fibula-offset-coronal-membrane-window",
+      "normal": [
+        0,
+        0,
+        1
+      ],
+      "normalAngleDegrees": 90,
+      "reason": "Transverse to the membrane aperture’s anteroposterior axis; whole crural interval remains open."
+    }
+  },
+  "artifacts": [
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "sha256": "4178f3763541d580c633fc55ebdef2872293ca99121d05c080803bfac63954b0",
+      "bytes": 707968
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.sdfb",
+      "sha256": "7bf72bdf5921d48988e5db4f32acfc775cfa222a712980c2ac023ceee77bff97",
+      "bytes": 395200
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.hmc",
+      "sha256": "a6e44a09e5b23b4e127a1c14fbffdcf6fb28edef3b1d21b12538421b1812ece8",
+      "bytes": 17547998
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "sha256": "7aa633f02431ee84e7917351a81c3f6372c5b5eefb49b6fc32254cb8fbed108d",
+      "bytes": 11467
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/element.q42",
+      "sha256": "ee294b6ffeaf466810c2bde54cd3197c06576c04384527ec2d70fe9650e43972",
+      "bytes": 11467
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/strict/female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.hmc",
+      "sha256": "a6e44a09e5b23b4e127a1c14fbffdcf6fb28edef3b1d21b12538421b1812ece8",
+      "bytes": 17547998
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/preview/front-view-assumed.png",
+      "sha256": "92af1485ca8614453c90c478193dccc6de230c07be6a40dc6374378bfd5e8894",
+      "bytes": 133883
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/preview/side-view-assumed.png",
+      "sha256": "85952a21dbf875c5aacd26fc7865cd72fc915e9f8a460a5fe9676790cb146895",
+      "bytes": 121416
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/preview/three-quarter-view-assumed.png",
+      "sha256": "a4857b3d831844884bad9d2024edccf9c9bc15d87e50ffa2cb6c48cccd153207",
+      "bytes": 137934
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/knee-detail-preview/three-quarter-view-assumed.png",
+      "sha256": "8be5e059421c38770df59f10d6e0add2047d14c1a5d7b28a05daa7cf4be95f49",
+      "bytes": 188079
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/knee-detail-preview/side-view-assumed.png",
+      "sha256": "059d342ab8acbf577b25463e94b90110a5b84b76bdc44957523822cbfe235ce0",
+      "bytes": 167583
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/knee-detail-preview/front-view-assumed.png",
+      "sha256": "77bbda67c7b43b08769e5d0575b8486f772af0f1457d776ec245ac90274d99e5",
+      "bytes": 182871
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/native-geometry-readback.json",
+      "sha256": "4be8271a15fe7f001088091e2e2993808e7db871aa7acfe591ac904323652bb1",
+      "bytes": 49388
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/semantic-readback.json",
+      "sha256": "8e3fd105e6d8caf53683f6fc3026862bee44ffecea4e1e0411abba2ce9e0cede",
+      "bytes": 28566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/native-model-validation.json",
+      "sha256": "65d25ff66d8fba4a993c79d7a1b230eefe3fae6daee57c48d5f04fe57a13dbc8",
+      "bytes": 7669
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/native-output-verification.log",
+      "sha256": "c649dcfb39cbc24008a4715dd8b3812a8cc20e97aa188cb785e81cd990500c05",
+      "bytes": 3182
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/native-strict.log",
+      "sha256": "570394c4a4adfb895ce52c1a182b9e6671bcf64b28243fcea304ac416312802b",
+      "bytes": 427
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/model-parameter-ledger.json",
+      "sha256": "56213e5630ee314a036e911c0f8d8bc3a7e4205866c55fa075d6bdd142d75d8b",
+      "bytes": 1335
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/selection.json",
+      "sha256": "63ad0e6e8563a2a2b105fb88d86262ff2bd59c11c56b6665251be85634f981ce",
+      "bytes": 5793
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/preview/review-receipt.json",
+      "sha256": "14a4a982a053c20304d47c98d63d0e9d0519bf086ba75e131890cbcf7c0f2c63",
+      "bytes": 3829
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/knee-detail-preview/review-receipt.json",
+      "sha256": "7c9a0d06dacf2a9f59c81abd6c6999f58c656e3620544f60b6ac53f15c90def6",
+      "bytes": 3770
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/source.vibe",
+      "sha256": "5c91a85ae0613a21e136efa9922c335fa518b7a97271c125ef9687b6c5fca6f2",
+      "bytes": 2961
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/semantics/authorship.n3",
+      "sha256": "898ed783a896722114dfeb777aa89628aee4ebd19ebac50735483f88f8e53cff",
+      "bytes": 786
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/semantics/element.n3",
+      "sha256": "70ed69e51e456e7d4e6d91f3b9f532bc46c0fe0d857155bdd958ec05a108a408",
+      "bytes": 50503
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/semantics/element.shacl.ttl",
+      "sha256": "652288e65be97196a64bd0e84d13e8c8f2a6ba7f852797bed1a16ecb19023bbb",
+      "bytes": 574
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/semantics/element.shex",
+      "sha256": "e4d33dbbd14c5ab844e2391a9e760edbbc85dd9344f02fb60bcaba9d9b5214a9",
+      "bytes": 266
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/semantics/manifest.q42.yaml",
+      "sha256": "4f79f387c40f396aa0e7946f458409dc0714f8cf60a4c967f9a2a4abfef8e05b",
+      "bytes": 1092
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/semantics/native-geometry-readback.json",
+      "sha256": "4be8271a15fe7f001088091e2e2993808e7db871aa7acfe591ac904323652bb1",
+      "bytes": 49388
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/semantics/partonomy-rules.n3",
+      "sha256": "e87f4dc1d05fefb9be9f816c50c67ae3072c0f63c6cc041efb159cd98bf714e5",
+      "bytes": 296
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/semantics/semantic-readback.json",
+      "sha256": "8e3fd105e6d8caf53683f6fc3026862bee44ffecea4e1e0411abba2ce9e0cede",
+      "bytes": 28566
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/semantics/species.md",
+      "sha256": "7318bcd7bdaca63d081757b1c0a9e46c852b133f00e3c43331a53892e2d0b781",
+      "bytes": 325
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/sections/axial-crural-tibia-fibula-offset-coronal-membrane-window.json",
+      "sha256": "9b1e8a0ece0181d52d8e0779266f8583b9c3c77f2bb2fe5c8773bceebbdd5389",
+      "bytes": 1295
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/sections/coronal-femoro-tibio-fibular-column-offset-medullary.json",
+      "sha256": "600b566649fbb94834683cb42d336be4d34632e04e8fcd2943425772a622b72b",
+      "bytes": 1295
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/diagnostics/axial-crural-tibia-fibula.json",
+      "sha256": "3b20f3db8632023f8dffc0f7206b1749449e6fa0c2b0dfbb9402541fd28be076",
+      "bytes": 1274
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/diagnostics/coronal-femoro-tibio-fibular-column.json",
+      "sha256": "d0a65831bb8cc138b2683128a429bf8395b41f132b4878206fb91c143cbc20f6",
+      "bytes": 1274
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/diagnostics/sagittal-patellofemoral-intercondylar.json",
+      "sha256": "84806b8fdcef5c580aacff320bfc5700feac73b0de76cdbeb17d8ccd99bfe32b",
+      "bytes": 1273
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/registered-sources/crural-membrane.10d",
+      "sha256": "edd402ec2c3b11664714839fae6c780d2a9c23356a8f9440c36b62b0d0419cca",
+      "bytes": 1495168
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/registered-sources/crural-membrane.sdfb",
+      "sha256": "7e4c085557f2088d2651ec7f8a1a78e1aefb04604844f9935bbea161482ea8e8",
+      "bytes": 1472320
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/registered-sources/femoral-local.10d",
+      "sha256": "e35ee4af2b91eea481bfd643ad2334a9fed5b32c6dfaedec5afc5e6630501da2",
+      "bytes": 730560
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/registered-sources/femoral-local.sdfb",
+      "sha256": "dd40a464c576fdbdf1e48fb6cf528153cb8a225c856e18d934886d2965c445ae",
+      "bytes": 682048
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/registered-sources/registered-knee-detail.10d",
+      "sha256": "dc4f3e186ab59176e1eac090c83c0818305e2bd505b72a495da5c489b0b4d832",
+      "bytes": 71808
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/registered-sources/tibial-local.10d",
+      "sha256": "ab5c0a0fcb59cdff313f9308f40c5ae8946ef9d3633fa77b564e1cc099ef145e",
+      "bytes": 738112
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/registered-sources/tibial-local.sdfb",
+      "sha256": "844737f5262cea96724ce4b341cd008c101371b289b1c402e0d568d46533b1c2",
+      "bytes": 691264
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/registered-sources/tissue-control.10d",
+      "sha256": "5cd1503145acfda7b3d539103ede6ec8fca3576af318e2255a4fba14277742e4",
+      "bytes": 552512
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/authoring/author.py",
+      "sha256": "8499ba194f4a4414d821b411cbe07919f95a695f93c711e10214d3c7b7afc85b",
+      "bytes": 12969
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/authoring/crural.vibe",
+      "sha256": "2f918bc66798359098b48da9d24cb923e0a4d130ee16036b5437a412bf5a4cc7",
+      "bytes": 31410
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/authoring/diagnostic.vibe",
+      "sha256": "ad353e72c815ea6ccd95a3b6f0cfa4b16d915dac9f9d52bb4a2d0d43887d725c",
+      "bytes": 218787
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/authoring/femoral-local.vibe",
+      "sha256": "cdd3df6759fc1f40b976b8b7f0100fd7849b2eb45a930a172c3fb316e070e21d",
+      "bytes": 69856
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/authoring/finish.py",
+      "sha256": "76a17397fa5ff37e8a0ba6f3f2f55dca14f27ba748db412ae2428377aee6eab0",
+      "bytes": 27197
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/authoring/knee-detail.vibe",
+      "sha256": "c42c4fa395b14a499a6c0d961f9f7478d683b3cf45582c91542201584c256207",
+      "bytes": 46436
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/authoring/medullary.vibe",
+      "sha256": "1c5a848630b73bff45052eadd804f873d4f984ff48abeeca39d464fe4b83c81d",
+      "bytes": 225885
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/authoring/sections.vibe",
+      "sha256": "53a94045d8289bf36f674aad1c9cadd1300fc3ebdd5c0abf60592ad061cd3815",
+      "bytes": 1374
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/authoring/semantics.py",
+      "sha256": "aa9b77aab6e49b7df8773551bb4f7ea26e287196f4ad3c549910aa7e64796942",
+      "bytes": 11125
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/authoring/tibial-local.vibe",
+      "sha256": "8dae68554a088c3bd2c5e5babd32a0c547ab8579488eb71dcf511019a2351de7",
+      "bytes": 65889
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/authoring/typed-native-rig.vibe",
+      "sha256": "b261f1f30d3b87d7aea50b83606541c66cfa73610714623f351ab91864f7c5b4",
+      "bytes": 226081
+    },
+    {
+      "path": "C:/github/synth/production/anatomy-wave73/limb-lower-femur-tibia-fibula-r2/canonical/export/authoring/typed_rig_update.py",
+      "sha256": "c205787dcf9456abca5d0d1316768fe949b2d7abc0f01e853af491332758d37f",
+      "bytes": 3986
+    }
+  ]
+}

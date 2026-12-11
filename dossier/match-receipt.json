@@ -1,0 +1,917 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2",
+  "handoff_bytes": 37777,
+  "handoff_sha256": "f72676ce6ded6d5bc467d3b594d604dbb1c0615652de36a83c53549fcdb07555",
+  "checked_at": "2026-11-29T23:12:25.461590+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "bytes": 707968,
+      "sha256": "4178f3763541d580c633fc55ebdef2872293ca99121d05c080803bfac63954b0",
+      "claimed": "4178f3763541d580c633fc55ebdef2872293ca99121d05c080803bfac63954b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.sdfb",
+      "bytes": 395200,
+      "sha256": "7bf72bdf5921d48988e5db4f32acfc775cfa222a712980c2ac023ceee77bff97",
+      "claimed": "7bf72bdf5921d48988e5db4f32acfc775cfa222a712980c2ac023ceee77bff97"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.hmc",
+      "bytes": 17547998,
+      "sha256": "a6e44a09e5b23b4e127a1c14fbffdcf6fb28edef3b1d21b12538421b1812ece8",
+      "claimed": "a6e44a09e5b23b4e127a1c14fbffdcf6fb28edef3b1d21b12538421b1812ece8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "bytes": 11467,
+      "sha256": "7aa633f02431ee84e7917351a81c3f6372c5b5eefb49b6fc32254cb8fbed108d",
+      "claimed": "7aa633f02431ee84e7917351a81c3f6372c5b5eefb49b6fc32254cb8fbed108d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\element.q42",
+      "bytes": 11467,
+      "sha256": "ee294b6ffeaf466810c2bde54cd3197c06576c04384527ec2d70fe9650e43972",
+      "claimed": "ee294b6ffeaf466810c2bde54cd3197c06576c04384527ec2d70fe9650e43972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\strict\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.hmc",
+      "bytes": 17547998,
+      "sha256": "a6e44a09e5b23b4e127a1c14fbffdcf6fb28edef3b1d21b12538421b1812ece8",
+      "claimed": "a6e44a09e5b23b4e127a1c14fbffdcf6fb28edef3b1d21b12538421b1812ece8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\preview\\front-view-assumed.png",
+      "bytes": 133883,
+      "sha256": "92af1485ca8614453c90c478193dccc6de230c07be6a40dc6374378bfd5e8894",
+      "claimed": "92af1485ca8614453c90c478193dccc6de230c07be6a40dc6374378bfd5e8894"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\preview\\side-view-assumed.png",
+      "bytes": 121416,
+      "sha256": "85952a21dbf875c5aacd26fc7865cd72fc915e9f8a460a5fe9676790cb146895",
+      "claimed": "85952a21dbf875c5aacd26fc7865cd72fc915e9f8a460a5fe9676790cb146895"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\preview\\three-quarter-view-assumed.png",
+      "bytes": 137934,
+      "sha256": "a4857b3d831844884bad9d2024edccf9c9bc15d87e50ffa2cb6c48cccd153207",
+      "claimed": "a4857b3d831844884bad9d2024edccf9c9bc15d87e50ffa2cb6c48cccd153207"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\knee-detail-preview\\three-quarter-view-assumed.png",
+      "bytes": 188079,
+      "sha256": "8be5e059421c38770df59f10d6e0add2047d14c1a5d7b28a05daa7cf4be95f49",
+      "claimed": "8be5e059421c38770df59f10d6e0add2047d14c1a5d7b28a05daa7cf4be95f49"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\knee-detail-preview\\side-view-assumed.png",
+      "bytes": 167583,
+      "sha256": "059d342ab8acbf577b25463e94b90110a5b84b76bdc44957523822cbfe235ce0",
+      "claimed": "059d342ab8acbf577b25463e94b90110a5b84b76bdc44957523822cbfe235ce0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\knee-detail-preview\\front-view-assumed.png",
+      "bytes": 182871,
+      "sha256": "77bbda67c7b43b08769e5d0575b8486f772af0f1457d776ec245ac90274d99e5",
+      "claimed": "77bbda67c7b43b08769e5d0575b8486f772af0f1457d776ec245ac90274d99e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\native-geometry-readback.json",
+      "bytes": 49388,
+      "sha256": "4be8271a15fe7f001088091e2e2993808e7db871aa7acfe591ac904323652bb1",
+      "claimed": "4be8271a15fe7f001088091e2e2993808e7db871aa7acfe591ac904323652bb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\semantic-readback.json",
+      "bytes": 28566,
+      "sha256": "8e3fd105e6d8caf53683f6fc3026862bee44ffecea4e1e0411abba2ce9e0cede",
+      "claimed": "8e3fd105e6d8caf53683f6fc3026862bee44ffecea4e1e0411abba2ce9e0cede"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\native-model-validation.json",
+      "bytes": 7669,
+      "sha256": "65d25ff66d8fba4a993c79d7a1b230eefe3fae6daee57c48d5f04fe57a13dbc8",
+      "claimed": "65d25ff66d8fba4a993c79d7a1b230eefe3fae6daee57c48d5f04fe57a13dbc8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\native-output-verification.log",
+      "bytes": 3182,
+      "sha256": "c649dcfb39cbc24008a4715dd8b3812a8cc20e97aa188cb785e81cd990500c05",
+      "claimed": "c649dcfb39cbc24008a4715dd8b3812a8cc20e97aa188cb785e81cd990500c05"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\native-strict.log",
+      "bytes": 427,
+      "sha256": "570394c4a4adfb895ce52c1a182b9e6671bcf64b28243fcea304ac416312802b",
+      "claimed": "570394c4a4adfb895ce52c1a182b9e6671bcf64b28243fcea304ac416312802b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\model-parameter-ledger.json",
+      "bytes": 1335,
+      "sha256": "56213e5630ee314a036e911c0f8d8bc3a7e4205866c55fa075d6bdd142d75d8b",
+      "claimed": "56213e5630ee314a036e911c0f8d8bc3a7e4205866c55fa075d6bdd142d75d8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\selection.json",
+      "bytes": 5793,
+      "sha256": "63ad0e6e8563a2a2b105fb88d86262ff2bd59c11c56b6665251be85634f981ce",
+      "claimed": "63ad0e6e8563a2a2b105fb88d86262ff2bd59c11c56b6665251be85634f981ce"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\preview\\review-receipt.json",
+      "bytes": 3829,
+      "sha256": "14a4a982a053c20304d47c98d63d0e9d0519bf086ba75e131890cbcf7c0f2c63",
+      "claimed": "14a4a982a053c20304d47c98d63d0e9d0519bf086ba75e131890cbcf7c0f2c63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\knee-detail-preview\\review-receipt.json",
+      "bytes": 3770,
+      "sha256": "7c9a0d06dacf2a9f59c81abd6c6999f58c656e3620544f60b6ac53f15c90def6",
+      "claimed": "7c9a0d06dacf2a9f59c81abd6c6999f58c656e3620544f60b6ac53f15c90def6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\source.vibe",
+      "bytes": 2961,
+      "sha256": "5c91a85ae0613a21e136efa9922c335fa518b7a97271c125ef9687b6c5fca6f2",
+      "claimed": "5c91a85ae0613a21e136efa9922c335fa518b7a97271c125ef9687b6c5fca6f2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\semantics\\authorship.n3",
+      "bytes": 786,
+      "sha256": "898ed783a896722114dfeb777aa89628aee4ebd19ebac50735483f88f8e53cff",
+      "claimed": "898ed783a896722114dfeb777aa89628aee4ebd19ebac50735483f88f8e53cff"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\semantics\\element.n3",
+      "bytes": 50503,
+      "sha256": "70ed69e51e456e7d4e6d91f3b9f532bc46c0fe0d857155bdd958ec05a108a408",
+      "claimed": "70ed69e51e456e7d4e6d91f3b9f532bc46c0fe0d857155bdd958ec05a108a408"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\semantics\\element.shacl.ttl",
+      "bytes": 574,
+      "sha256": "652288e65be97196a64bd0e84d13e8c8f2a6ba7f852797bed1a16ecb19023bbb",
+      "claimed": "652288e65be97196a64bd0e84d13e8c8f2a6ba7f852797bed1a16ecb19023bbb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\semantics\\element.shex",
+      "bytes": 266,
+      "sha256": "e4d33dbbd14c5ab844e2391a9e760edbbc85dd9344f02fb60bcaba9d9b5214a9",
+      "claimed": "e4d33dbbd14c5ab844e2391a9e760edbbc85dd9344f02fb60bcaba9d9b5214a9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\semantics\\manifest.q42.yaml",
+      "bytes": 1092,
+      "sha256": "4f79f387c40f396aa0e7946f458409dc0714f8cf60a4c967f9a2a4abfef8e05b",
+      "claimed": "4f79f387c40f396aa0e7946f458409dc0714f8cf60a4c967f9a2a4abfef8e05b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\semantics\\native-geometry-readback.json",
+      "bytes": 49388,
+      "sha256": "4be8271a15fe7f001088091e2e2993808e7db871aa7acfe591ac904323652bb1",
+      "claimed": "4be8271a15fe7f001088091e2e2993808e7db871aa7acfe591ac904323652bb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\semantics\\partonomy-rules.n3",
+      "bytes": 296,
+      "sha256": "e87f4dc1d05fefb9be9f816c50c67ae3072c0f63c6cc041efb159cd98bf714e5",
+      "claimed": "e87f4dc1d05fefb9be9f816c50c67ae3072c0f63c6cc041efb159cd98bf714e5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\semantics\\semantic-readback.json",
+      "bytes": 28566,
+      "sha256": "8e3fd105e6d8caf53683f6fc3026862bee44ffecea4e1e0411abba2ce9e0cede",
+      "claimed": "8e3fd105e6d8caf53683f6fc3026862bee44ffecea4e1e0411abba2ce9e0cede"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\semantics\\species.md",
+      "bytes": 325,
+      "sha256": "7318bcd7bdaca63d081757b1c0a9e46c852b133f00e3c43331a53892e2d0b781",
+      "claimed": "7318bcd7bdaca63d081757b1c0a9e46c852b133f00e3c43331a53892e2d0b781"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\sections\\axial-crural-tibia-fibula-offset-coronal-membrane-window.json",
+      "bytes": 1295,
+      "sha256": "9b1e8a0ece0181d52d8e0779266f8583b9c3c77f2bb2fe5c8773bceebbdd5389",
+      "claimed": "9b1e8a0ece0181d52d8e0779266f8583b9c3c77f2bb2fe5c8773bceebbdd5389"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\sections\\coronal-femoro-tibio-fibular-column-offset-medullary.json",
+      "bytes": 1295,
+      "sha256": "600b566649fbb94834683cb42d336be4d34632e04e8fcd2943425772a622b72b",
+      "claimed": "600b566649fbb94834683cb42d336be4d34632e04e8fcd2943425772a622b72b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\diagnostics\\axial-crural-tibia-fibula.json",
+      "bytes": 1274,
+      "sha256": "3b20f3db8632023f8dffc0f7206b1749449e6fa0c2b0dfbb9402541fd28be076",
+      "claimed": "3b20f3db8632023f8dffc0f7206b1749449e6fa0c2b0dfbb9402541fd28be076"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\diagnostics\\coronal-femoro-tibio-fibular-column.json",
+      "bytes": 1274,
+      "sha256": "d0a65831bb8cc138b2683128a429bf8395b41f132b4878206fb91c143cbc20f6",
+      "claimed": "d0a65831bb8cc138b2683128a429bf8395b41f132b4878206fb91c143cbc20f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\diagnostics\\sagittal-patellofemoral-intercondylar.json",
+      "bytes": 1273,
+      "sha256": "84806b8fdcef5c580aacff320bfc5700feac73b0de76cdbeb17d8ccd99bfe32b",
+      "claimed": "84806b8fdcef5c580aacff320bfc5700feac73b0de76cdbeb17d8ccd99bfe32b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\registered-sources\\crural-membrane.10d",
+      "bytes": 1495168,
+      "sha256": "edd402ec2c3b11664714839fae6c780d2a9c23356a8f9440c36b62b0d0419cca",
+      "claimed": "edd402ec2c3b11664714839fae6c780d2a9c23356a8f9440c36b62b0d0419cca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\registered-sources\\crural-membrane.sdfb",
+      "bytes": 1472320,
+      "sha256": "7e4c085557f2088d2651ec7f8a1a78e1aefb04604844f9935bbea161482ea8e8",
+      "claimed": "7e4c085557f2088d2651ec7f8a1a78e1aefb04604844f9935bbea161482ea8e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\registered-sources\\femoral-local.10d",
+      "bytes": 730560,
+      "sha256": "e35ee4af2b91eea481bfd643ad2334a9fed5b32c6dfaedec5afc5e6630501da2",
+      "claimed": "e35ee4af2b91eea481bfd643ad2334a9fed5b32c6dfaedec5afc5e6630501da2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\registered-sources\\femoral-local.sdfb",
+      "bytes": 682048,
+      "sha256": "dd40a464c576fdbdf1e48fb6cf528153cb8a225c856e18d934886d2965c445ae",
+      "claimed": "dd40a464c576fdbdf1e48fb6cf528153cb8a225c856e18d934886d2965c445ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\registered-sources\\registered-knee-detail.10d",
+      "bytes": 71808,
+      "sha256": "dc4f3e186ab59176e1eac090c83c0818305e2bd505b72a495da5c489b0b4d832",
+      "claimed": "dc4f3e186ab59176e1eac090c83c0818305e2bd505b72a495da5c489b0b4d832"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\registered-sources\\tibial-local.10d",
+      "bytes": 738112,
+      "sha256": "ab5c0a0fcb59cdff313f9308f40c5ae8946ef9d3633fa77b564e1cc099ef145e",
+      "claimed": "ab5c0a0fcb59cdff313f9308f40c5ae8946ef9d3633fa77b564e1cc099ef145e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\registered-sources\\tibial-local.sdfb",
+      "bytes": 691264,
+      "sha256": "844737f5262cea96724ce4b341cd008c101371b289b1c402e0d568d46533b1c2",
+      "claimed": "844737f5262cea96724ce4b341cd008c101371b289b1c402e0d568d46533b1c2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\registered-sources\\tissue-control.10d",
+      "bytes": 552512,
+      "sha256": "5cd1503145acfda7b3d539103ede6ec8fca3576af318e2255a4fba14277742e4",
+      "claimed": "5cd1503145acfda7b3d539103ede6ec8fca3576af318e2255a4fba14277742e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\authoring\\author.py",
+      "bytes": 12969,
+      "sha256": "8499ba194f4a4414d821b411cbe07919f95a695f93c711e10214d3c7b7afc85b",
+      "claimed": "8499ba194f4a4414d821b411cbe07919f95a695f93c711e10214d3c7b7afc85b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\authoring\\crural.vibe",
+      "bytes": 31410,
+      "sha256": "2f918bc66798359098b48da9d24cb923e0a4d130ee16036b5437a412bf5a4cc7",
+      "claimed": "2f918bc66798359098b48da9d24cb923e0a4d130ee16036b5437a412bf5a4cc7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\authoring\\diagnostic.vibe",
+      "bytes": 218787,
+      "sha256": "ad353e72c815ea6ccd95a3b6f0cfa4b16d915dac9f9d52bb4a2d0d43887d725c",
+      "claimed": "ad353e72c815ea6ccd95a3b6f0cfa4b16d915dac9f9d52bb4a2d0d43887d725c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\authoring\\femoral-local.vibe",
+      "bytes": 69856,
+      "sha256": "cdd3df6759fc1f40b976b8b7f0100fd7849b2eb45a930a172c3fb316e070e21d",
+      "claimed": "cdd3df6759fc1f40b976b8b7f0100fd7849b2eb45a930a172c3fb316e070e21d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\authoring\\finish.py",
+      "bytes": 27197,
+      "sha256": "76a17397fa5ff37e8a0ba6f3f2f55dca14f27ba748db412ae2428377aee6eab0",
+      "claimed": "76a17397fa5ff37e8a0ba6f3f2f55dca14f27ba748db412ae2428377aee6eab0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\authoring\\knee-detail.vibe",
+      "bytes": 46436,
+      "sha256": "c42c4fa395b14a499a6c0d961f9f7478d683b3cf45582c91542201584c256207",
+      "claimed": "c42c4fa395b14a499a6c0d961f9f7478d683b3cf45582c91542201584c256207"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\authoring\\medullary.vibe",
+      "bytes": 225885,
+      "sha256": "1c5a848630b73bff45052eadd804f873d4f984ff48abeeca39d464fe4b83c81d",
+      "claimed": "1c5a848630b73bff45052eadd804f873d4f984ff48abeeca39d464fe4b83c81d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\authoring\\sections.vibe",
+      "bytes": 1374,
+      "sha256": "53a94045d8289bf36f674aad1c9cadd1300fc3ebdd5c0abf60592ad061cd3815",
+      "claimed": "53a94045d8289bf36f674aad1c9cadd1300fc3ebdd5c0abf60592ad061cd3815"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\authoring\\semantics.py",
+      "bytes": 11125,
+      "sha256": "aa9b77aab6e49b7df8773551bb4f7ea26e287196f4ad3c549910aa7e64796942",
+      "claimed": "aa9b77aab6e49b7df8773551bb4f7ea26e287196f4ad3c549910aa7e64796942"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\authoring\\tibial-local.vibe",
+      "bytes": 65889,
+      "sha256": "8dae68554a088c3bd2c5e5babd32a0c547ab8579488eb71dcf511019a2351de7",
+      "claimed": "8dae68554a088c3bd2c5e5babd32a0c547ab8579488eb71dcf511019a2351de7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\authoring\\typed-native-rig.vibe",
+      "bytes": 226081,
+      "sha256": "b261f1f30d3b87d7aea50b83606541c66cfa73610714623f351ab91864f7c5b4",
+      "claimed": "b261f1f30d3b87d7aea50b83606541c66cfa73610714623f351ab91864f7c5b4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\authoring\\typed_rig_update.py",
+      "bytes": 3986,
+      "sha256": "c205787dcf9456abca5d0d1316768fe949b2d7abc0f01e853af491332758d37f",
+      "claimed": "c205787dcf9456abca5d0d1316768fe949b2d7abc0f01e853af491332758d37f"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native-typed-rig-replay\\source-leaf.hmc",
+      "bytes": 1349318,
+      "sha256": "c1dcea4b276f5274dc0998b033834e9a99479f76a5441f5b52037fb70eec072c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native-typed-section\\source-leaf.hmc",
+      "bytes": 730710,
+      "sha256": "e061303e39b721d51e502e8af01a09b3c8225b461b35d0be531c7f3b849642ae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-native-cap-preflight\\source-leaf.hmc",
+      "bytes": 2239118,
+      "sha256": "772d20bf2e9f05212a2f21a728f09d8f52e67c5a316df9420997b32ebd78902c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\selected-native\\diagnostic\\source-leaf.hmc",
+      "bytes": 1033805,
+      "sha256": "579a2a3aacd82fde9a7fa689e67f94bd4585328c7d6be8dfd271245a29664337"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\selected-native\\medullary\\source-leaf.hmc",
+      "bytes": 1349316,
+      "sha256": "8122e54556bcd2111397b09ec4f8972b07cb3047baabf3ad0df25d0ac5e2ea7f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\selected-native\\witness\\source-leaf.hmc",
+      "bytes": 533698,
+      "sha256": "fbd94ccca234282b86d1e8c11e3f7e47428688d1283021ddf480ba1c1552337e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.hmc",
+      "bytes": 17063173,
+      "sha256": "7f3201b661a3283bf8cb8150274e2fc4318bf0069588152ff5e3b176bdc6ecf0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\strict\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.hmc",
+      "bytes": 17063173,
+      "sha256": "7f3201b661a3283bf8cb8150274e2fc4318bf0069588152ff5e3b176bdc6ecf0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.hmc",
+      "bytes": 17071380,
+      "sha256": "abf5dfc91d0e9f6bde8b877f51d969e83960d92df34c70757dfb4b6eb5ffd4f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\strict\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.hmc",
+      "bytes": 17071380,
+      "sha256": "abf5dfc91d0e9f6bde8b877f51d969e83960d92df34c70757dfb4b6eb5ffd4f4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\crural\\source-leaf.hmc",
+      "bytes": 3020399,
+      "sha256": "55838e8de495548f2ce59511b612aa2bbec0dc580bc7913735f27725b2334851"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\diagnostic\\source-leaf.hmc",
+      "bytes": 1033812,
+      "sha256": "14ea82016a2189a0b67b427f9973197bdadf1bef62104514a0a95d9957f9d70e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\femoral-local\\source-leaf.hmc",
+      "bytes": 1504851,
+      "sha256": "6a0e59ed3a1f415de774b4b9e9dba4dde7b56637daebc750417d93b534c2bccb"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\knee-detail\\source-leaf.hmc",
+      "bytes": 132332,
+      "sha256": "86afd1f82cd332f8506edf06cd51752811520bf64ff9083a5f015033f1d26ee9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\medullary\\source-leaf.hmc",
+      "bytes": 1349317,
+      "sha256": "e49af618d4480508e1717f0944a69b8dd236f7c04374419cc5c9acf4aa6dbf2e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\sections\\source-leaf.hmc",
+      "bytes": 2806445,
+      "sha256": "9eb4fe8edb760145a3c159312d70b00fb367bffecedd958cc5e2caa71126ae4f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\tibial-local\\source-leaf.hmc",
+      "bytes": 1517123,
+      "sha256": "a1c4e16946c92a42ff8ec48d2c573c46ff0e4d540c1ea6f54a292cc4d9296f8b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\witness\\source-leaf.hmc",
+      "bytes": 533701,
+      "sha256": "900294e99ab9bdf6b2b0035ee566dff1a3f7b23622b3d7997e9588c282c2d1c0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native\\crural\\source-leaf.hmc",
+      "bytes": 1222259,
+      "sha256": "5a28203fadb8fc7efe2c52e82d58d414db3c3cf44efc18f6325d6f0496a8558e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native\\diagnostic\\source-leaf.hmc",
+      "bytes": 1042003,
+      "sha256": "4ff68c4788854da04ac6d687c27ff64eca06a77cb06d95e60c55cdc571706abe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native\\medullary\\source-leaf.hmc",
+      "bytes": 1349313,
+      "sha256": "2b8017901cdf0bd6c5c7c0c834daeae3ebb578f5b09ed374e28edcda350476a1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native\\witness\\source-leaf.hmc",
+      "bytes": 533696,
+      "sha256": "2d4fb4e8f5e98f451b4fe89525bc82dece0928addcd7fec589b2c238aedcd132"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\final-witness-crossings\\geometry-witness.10d",
+      "bytes": 302528,
+      "sha256": "5d2fee91a192937435f7e1f0b2587ad43f8e83c679f0e8f8347bd878ef7cd0bc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\primary-crossing-proof\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "bytes": 707968,
+      "sha256": "2a42a7dbf5fd9e54d9653caad64ab8a754264d688a765c57cfad6d1b89d93e5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\witness-analysis\\geometry-witness.10d",
+      "bytes": 303104,
+      "sha256": "6d5ecb8960146c63f906b05072858426726a17328b3363aa7a2cadc9c95899f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\selected-native\\witness\\export\\geometry-witness.10d",
+      "bytes": 302528,
+      "sha256": "459cc3dcc16f5fcaee6f34309a7ff42a9bd6d2337108c1430ff932ab6223bcbf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\selected-native\\medullary\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "bytes": 707968,
+      "sha256": "660e419f055e8f48a76349b9327fa474e6fbee43dcb75902f442cd24b311976b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\selected-native\\diagnostic\\export\\tissue-control.10d",
+      "bytes": 552512,
+      "sha256": "ed5c3a534ef70b977554a09dc60a0ed12ff6fe3cca1723dbfdea42bb948dd088"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "bytes": 707968,
+      "sha256": "2a42a7dbf5fd9e54d9653caad64ab8a754264d688a765c57cfad6d1b89d93e5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\strict\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "bytes": 707968,
+      "sha256": "2a42a7dbf5fd9e54d9653caad64ab8a754264d688a765c57cfad6d1b89d93e5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\strict\\export\\registered-sources\\crural-membrane.10d",
+      "bytes": 1495168,
+      "sha256": "edd402ec2c3b11664714839fae6c780d2a9c23356a8f9440c36b62b0d0419cca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\strict\\export\\registered-sources\\femoral-local.10d",
+      "bytes": 730560,
+      "sha256": "e35ee4af2b91eea481bfd643ad2334a9fed5b32c6dfaedec5afc5e6630501da2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\strict\\export\\registered-sources\\registered-knee-detail.10d",
+      "bytes": 71808,
+      "sha256": "dc4f3e186ab59176e1eac090c83c0818305e2bd505b72a495da5c489b0b4d832"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\strict\\export\\registered-sources\\tibial-local.10d",
+      "bytes": 738112,
+      "sha256": "ab5c0a0fcb59cdff313f9308f40c5ae8946ef9d3633fa77b564e1cc099ef145e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\strict\\export\\registered-sources\\tissue-control.10d",
+      "bytes": 552512,
+      "sha256": "5cd1503145acfda7b3d539103ede6ec8fca3576af318e2255a4fba14277742e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\export\\registered-sources\\crural-membrane.10d",
+      "bytes": 1495168,
+      "sha256": "edd402ec2c3b11664714839fae6c780d2a9c23356a8f9440c36b62b0d0419cca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\export\\registered-sources\\femoral-local.10d",
+      "bytes": 730560,
+      "sha256": "e35ee4af2b91eea481bfd643ad2334a9fed5b32c6dfaedec5afc5e6630501da2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\export\\registered-sources\\registered-knee-detail.10d",
+      "bytes": 71808,
+      "sha256": "dc4f3e186ab59176e1eac090c83c0818305e2bd505b72a495da5c489b0b4d832"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\export\\registered-sources\\tibial-local.10d",
+      "bytes": 738112,
+      "sha256": "ab5c0a0fcb59cdff313f9308f40c5ae8946ef9d3633fa77b564e1cc099ef145e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\export\\registered-sources\\tissue-control.10d",
+      "bytes": 552512,
+      "sha256": "5cd1503145acfda7b3d539103ede6ec8fca3576af318e2255a4fba14277742e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "bytes": 707968,
+      "sha256": "2a42a7dbf5fd9e54d9653caad64ab8a754264d688a765c57cfad6d1b89d93e5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\strict\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "bytes": 707968,
+      "sha256": "2a42a7dbf5fd9e54d9653caad64ab8a754264d688a765c57cfad6d1b89d93e5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\strict\\export\\registered-sources\\crural-membrane.10d",
+      "bytes": 1495168,
+      "sha256": "edd402ec2c3b11664714839fae6c780d2a9c23356a8f9440c36b62b0d0419cca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\strict\\export\\registered-sources\\femoral-local.10d",
+      "bytes": 730560,
+      "sha256": "e35ee4af2b91eea481bfd643ad2334a9fed5b32c6dfaedec5afc5e6630501da2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\strict\\export\\registered-sources\\registered-knee-detail.10d",
+      "bytes": 71808,
+      "sha256": "dc4f3e186ab59176e1eac090c83c0818305e2bd505b72a495da5c489b0b4d832"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\strict\\export\\registered-sources\\tibial-local.10d",
+      "bytes": 738112,
+      "sha256": "ab5c0a0fcb59cdff313f9308f40c5ae8946ef9d3633fa77b564e1cc099ef145e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\strict\\export\\registered-sources\\tissue-control.10d",
+      "bytes": 552512,
+      "sha256": "5cd1503145acfda7b3d539103ede6ec8fca3576af318e2255a4fba14277742e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\export\\registered-sources\\crural-membrane.10d",
+      "bytes": 1495168,
+      "sha256": "edd402ec2c3b11664714839fae6c780d2a9c23356a8f9440c36b62b0d0419cca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\export\\registered-sources\\femoral-local.10d",
+      "bytes": 730560,
+      "sha256": "e35ee4af2b91eea481bfd643ad2334a9fed5b32c6dfaedec5afc5e6630501da2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\export\\registered-sources\\registered-knee-detail.10d",
+      "bytes": 71808,
+      "sha256": "dc4f3e186ab59176e1eac090c83c0818305e2bd505b72a495da5c489b0b4d832"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\export\\registered-sources\\tibial-local.10d",
+      "bytes": 738112,
+      "sha256": "ab5c0a0fcb59cdff313f9308f40c5ae8946ef9d3633fa77b564e1cc099ef145e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\export\\registered-sources\\tissue-control.10d",
+      "bytes": 552512,
+      "sha256": "5cd1503145acfda7b3d539103ede6ec8fca3576af318e2255a4fba14277742e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\witness\\export\\geometry-witness.10d",
+      "bytes": 302528,
+      "sha256": "5d2fee91a192937435f7e1f0b2587ad43f8e83c679f0e8f8347bd878ef7cd0bc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\tibial-local\\export\\tibial-local.10d",
+      "bytes": 738112,
+      "sha256": "ab5c0a0fcb59cdff313f9308f40c5ae8946ef9d3633fa77b564e1cc099ef145e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\medullary\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "bytes": 707968,
+      "sha256": "2a42a7dbf5fd9e54d9653caad64ab8a754264d688a765c57cfad6d1b89d93e5f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\knee-detail\\export\\registered-knee-detail.10d",
+      "bytes": 71808,
+      "sha256": "dc4f3e186ab59176e1eac090c83c0818305e2bd505b72a495da5c489b0b4d832"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\femoral-local\\export\\femoral-local.10d",
+      "bytes": 730560,
+      "sha256": "e35ee4af2b91eea481bfd643ad2334a9fed5b32c6dfaedec5afc5e6630501da2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\diagnostic\\export\\tissue-control.10d",
+      "bytes": 552512,
+      "sha256": "5cd1503145acfda7b3d539103ede6ec8fca3576af318e2255a4fba14277742e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\crural\\export\\crural-membrane.10d",
+      "bytes": 1495168,
+      "sha256": "edd402ec2c3b11664714839fae6c780d2a9c23356a8f9440c36b62b0d0419cca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native-typed-rig-replay\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "bytes": 707968,
+      "sha256": "4178f3763541d580c633fc55ebdef2872293ca99121d05c080803bfac63954b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native\\witness\\export\\geometry-witness.10d",
+      "bytes": 303104,
+      "sha256": "6d5ecb8960146c63f906b05072858426726a17328b3363aa7a2cadc9c95899f1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native\\medullary\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "bytes": 708480,
+      "sha256": "483cf641d0dff3d41d9445bf1cae539d9f9240f22d300bad750bd1d42c4a54c7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native\\diagnostic\\export\\tissue-control.10d",
+      "bytes": 553088,
+      "sha256": "a2f20de0558b8d4d548f50e7ab8e0c31487dc560c1026f6833c02f2359afddb6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native\\crural\\export\\crural-membrane.10d",
+      "bytes": 595520,
+      "sha256": "fbc579bbc1554cde5c799efe60be8ccc97176bacda260ceb4c33dd2d8d4d9bea"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\strict\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.10d",
+      "bytes": 707968,
+      "sha256": "4178f3763541d580c633fc55ebdef2872293ca99121d05c080803bfac63954b0"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\strict\\export\\registered-sources\\crural-membrane.10d",
+      "bytes": 1495168,
+      "sha256": "edd402ec2c3b11664714839fae6c780d2a9c23356a8f9440c36b62b0d0419cca"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\strict\\export\\registered-sources\\femoral-local.10d",
+      "bytes": 730560,
+      "sha256": "e35ee4af2b91eea481bfd643ad2334a9fed5b32c6dfaedec5afc5e6630501da2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\strict\\export\\registered-sources\\registered-knee-detail.10d",
+      "bytes": 71808,
+      "sha256": "dc4f3e186ab59176e1eac090c83c0818305e2bd505b72a495da5c489b0b4d832"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\strict\\export\\registered-sources\\tibial-local.10d",
+      "bytes": 738112,
+      "sha256": "ab5c0a0fcb59cdff313f9308f40c5ae8946ef9d3633fa77b564e1cc099ef145e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\strict\\export\\registered-sources\\tissue-control.10d",
+      "bytes": 552512,
+      "sha256": "5cd1503145acfda7b3d539103ede6ec8fca3576af318e2255a4fba14277742e4"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-osteological-semantics\\element.q42",
+      "bytes": 9381,
+      "sha256": "70f45f1cf9fcfccab183389c29bec960beb49511a536e63e7d68ae90d0903e10"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-osteological-semantics\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "bytes": 9381,
+      "sha256": "9d794029d001fdf6cc594eaefb913a067737c80a28fcab402bbe94a56e8feac7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-initial-medullary-offset\\element.q42",
+      "bytes": 9381,
+      "sha256": "92c798f4f92af7145559ca2c6f3913ab55b4e7a9a3b1badccc4a3d68a3eaa15f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-initial-medullary-offset\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "bytes": 9381,
+      "sha256": "73f435cf0663a0572b3d4d3b2bd94552b9aa8c98c81f1d465686f0c0fcb4e49b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-original-planes-semantics\\element.q42",
+      "bytes": 9209,
+      "sha256": "6c58c072c8bc63325c5b6ffeecd9154458b0d27f3b13bd6490e7d57d3e935753"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-original-planes-semantics\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "bytes": 9209,
+      "sha256": "559cee73b682ff63a6fba2e13dc5b33ea1dc7283a14b493bc4adbf7c487ee79a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\element.q42",
+      "bytes": 11068,
+      "sha256": "168a86f0afd9c42e9bb004808a5e64e08e4227348116f721d2fd2f085ee22954"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "bytes": 11068,
+      "sha256": "3baf3ff5c630f13e34927805d76a53d6dbdc7f53c5516c009a466dd0bf17810d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\export\\element.q42",
+      "bytes": 11068,
+      "sha256": "168a86f0afd9c42e9bb004808a5e64e08e4227348116f721d2fd2f085ee22954"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "bytes": 11068,
+      "sha256": "3baf3ff5c630f13e34927805d76a53d6dbdc7f53c5516c009a466dd0bf17810d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\strict\\export\\element.q42",
+      "bytes": 11068,
+      "sha256": "168a86f0afd9c42e9bb004808a5e64e08e4227348116f721d2fd2f085ee22954"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\strict\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "bytes": 11068,
+      "sha256": "3baf3ff5c630f13e34927805d76a53d6dbdc7f53c5516c009a466dd0bf17810d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\element.q42",
+      "bytes": 11467,
+      "sha256": "ee294b6ffeaf466810c2bde54cd3197c06576c04384527ec2d70fe9650e43972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "bytes": 11467,
+      "sha256": "7aa633f02431ee84e7917351a81c3f6372c5b5eefb49b6fc32254cb8fbed108d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\export\\element.q42",
+      "bytes": 11467,
+      "sha256": "ee294b6ffeaf466810c2bde54cd3197c06576c04384527ec2d70fe9650e43972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "bytes": 11467,
+      "sha256": "7aa633f02431ee84e7917351a81c3f6372c5b5eefb49b6fc32254cb8fbed108d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\strict\\export\\element.q42",
+      "bytes": 11467,
+      "sha256": "ee294b6ffeaf466810c2bde54cd3197c06576c04384527ec2d70fe9650e43972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\strict\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "bytes": 11467,
+      "sha256": "7aa633f02431ee84e7917351a81c3f6372c5b5eefb49b6fc32254cb8fbed108d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\element.q42",
+      "bytes": 11467,
+      "sha256": "ee294b6ffeaf466810c2bde54cd3197c06576c04384527ec2d70fe9650e43972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "bytes": 11467,
+      "sha256": "7aa633f02431ee84e7917351a81c3f6372c5b5eefb49b6fc32254cb8fbed108d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\strict\\export\\element.q42",
+      "bytes": 11467,
+      "sha256": "ee294b6ffeaf466810c2bde54cd3197c06576c04384527ec2d70fe9650e43972"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\strict\\export\\female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2.q42",
+      "bytes": 11467,
+      "sha256": "7aa633f02431ee84e7917351a81c3f6372c5b5eefb49b6fc32254cb8fbed108d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\strict\\export\\diagnostics\\coronal-femoro-tibio-fibular-column.json",
+      "bytes": 1274,
+      "sha256": "d0a65831bb8cc138b2683128a429bf8395b41f132b4878206fb91c143cbc20f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\strict\\export\\sections\\axial-crural-tibia-fibula-offset-coronal-membrane-window.json",
+      "bytes": 1295,
+      "sha256": "9b1e8a0ece0181d52d8e0779266f8583b9c3c77f2bb2fe5c8773bceebbdd5389"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\strict\\export\\sections\\coronal-femoro-tibio-fibular-column-offset-medullary.json",
+      "bytes": 1295,
+      "sha256": "de407954863da9eac394a07e3adbae02ff61a103472ceab418ae103b45663c0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\export\\diagnostics\\coronal-femoro-tibio-fibular-column.json",
+      "bytes": 1274,
+      "sha256": "d0a65831bb8cc138b2683128a429bf8395b41f132b4878206fb91c143cbc20f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\export\\sections\\axial-crural-tibia-fibula-offset-coronal-membrane-window.json",
+      "bytes": 1295,
+      "sha256": "9b1e8a0ece0181d52d8e0779266f8583b9c3c77f2bb2fe5c8773bceebbdd5389"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-first-osteological-package\\canonical\\export\\sections\\coronal-femoro-tibio-fibular-column-offset-medullary.json",
+      "bytes": 1295,
+      "sha256": "de407954863da9eac394a07e3adbae02ff61a103472ceab418ae103b45663c0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\strict\\export\\diagnostics\\coronal-femoro-tibio-fibular-column.json",
+      "bytes": 1274,
+      "sha256": "d0a65831bb8cc138b2683128a429bf8395b41f132b4878206fb91c143cbc20f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\strict\\export\\sections\\axial-crural-tibia-fibula-offset-coronal-membrane-window.json",
+      "bytes": 1295,
+      "sha256": "9b1e8a0ece0181d52d8e0779266f8583b9c3c77f2bb2fe5c8773bceebbdd5389"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\strict\\export\\sections\\coronal-femoro-tibio-fibular-column-offset-medullary.json",
+      "bytes": 1295,
+      "sha256": "de407954863da9eac394a07e3adbae02ff61a103472ceab418ae103b45663c0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\export\\diagnostics\\coronal-femoro-tibio-fibular-column.json",
+      "bytes": 1274,
+      "sha256": "d0a65831bb8cc138b2683128a429bf8395b41f132b4878206fb91c143cbc20f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\export\\sections\\axial-crural-tibia-fibula-offset-coronal-membrane-window.json",
+      "bytes": 1295,
+      "sha256": "9b1e8a0ece0181d52d8e0779266f8583b9c3c77f2bb2fe5c8773bceebbdd5389"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\scratch-before-typed-native-metadata\\canonical\\export\\sections\\coronal-femoro-tibio-fibular-column-offset-medullary.json",
+      "bytes": 1295,
+      "sha256": "de407954863da9eac394a07e3adbae02ff61a103472ceab418ae103b45663c0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\sections\\export\\diagnostics\\coronal-femoro-tibio-fibular-column.json",
+      "bytes": 1274,
+      "sha256": "d0a65831bb8cc138b2683128a429bf8395b41f132b4878206fb91c143cbc20f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\sections\\export\\sections\\axial-crural-tibia-fibula-offset-coronal-membrane-window.json",
+      "bytes": 1295,
+      "sha256": "9b1e8a0ece0181d52d8e0779266f8583b9c3c77f2bb2fe5c8773bceebbdd5389"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\release-native\\sections\\export\\sections\\coronal-femoro-tibio-fibular-column-offset-medullary.json",
+      "bytes": 1295,
+      "sha256": "de407954863da9eac394a07e3adbae02ff61a103472ceab418ae103b45663c0c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native-typed-section\\export\\diagnostics\\coronal-femoro-tibio-fibular-column.json",
+      "bytes": 1274,
+      "sha256": "d0a65831bb8cc138b2683128a429bf8395b41f132b4878206fb91c143cbc20f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native-typed-section\\export\\sections\\axial-crural-tibia-fibula-offset-coronal-membrane-window.json",
+      "bytes": 1295,
+      "sha256": "9b1e8a0ece0181d52d8e0779266f8583b9c3c77f2bb2fe5c8773bceebbdd5389"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\native-typed-section\\export\\sections\\coronal-femoro-tibio-fibular-column-offset-medullary.json",
+      "bytes": 1295,
+      "sha256": "600b566649fbb94834683cb42d336be4d34632e04e8fcd2943425772a622b72b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\strict\\export\\diagnostics\\coronal-femoro-tibio-fibular-column.json",
+      "bytes": 1274,
+      "sha256": "d0a65831bb8cc138b2683128a429bf8395b41f132b4878206fb91c143cbc20f6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\strict\\export\\sections\\axial-crural-tibia-fibula-offset-coronal-membrane-window.json",
+      "bytes": 1295,
+      "sha256": "9b1e8a0ece0181d52d8e0779266f8583b9c3c77f2bb2fe5c8773bceebbdd5389"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2\\canonical\\strict\\export\\sections\\coronal-femoro-tibio-fibular-column-offset-medullary.json",
+      "bytes": 1295,
+      "sha256": "600b566649fbb94834683cb42d336be4d34632e04e8fcd2943425772a622b72b"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

@@ -1,0 +1,9 @@
+{
+  "job": "LIMB-LOWER-BONES",
+  "assetId": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-left-articulated-femur-patella-tibia-and-fibula-crural-interosseous-column-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Complete representative female left femur, patella, tibia and fibula on one metric alignment chart. Two separate contained medullary corridors and a through-going proximal interosseous membrane aperture. Exact knee and crural planes plus registered cavity companions.",
+  "openScope": "The chart is synthetic. Cartilage, menisci, dynamic alignment, tissue mechanics, vascular patency, patient calibration, visitor acceptance and qualified clinical review remain open. The whole 56 sampling can alias thin cortex near oblique ends; separate geometric containment, clean planar picks and same-chart local signed controls establish the nominated marrow scope.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave73\\limb-lower-femur-tibia-fibula-r2"
+}

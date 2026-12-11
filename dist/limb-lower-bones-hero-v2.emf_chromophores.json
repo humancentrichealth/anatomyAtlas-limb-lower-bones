@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "femur_bone",
+  "tissue_profile": "skeletal",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.7425,
+      0.6902,
+      0.5952
+    ],
+    "p10_srgb": [
+      0.5333,
+      0.4745,
+      0.3725
+    ],
+    "p90_srgb": [
+      0.9059,
+      0.8667,
+      0.7882
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.1646,
+    "deoxyhemoglobin_fraction": 0.0231,
+    "bilirubin_biliverdin_fraction": 0.0428,
+    "hydroxyapatite_mineral_fraction": 0.6345,
+    "melanin_lipofuscin_fraction": 0.0901,
+    "water_collagen_scattering_fraction": 0.4023
+  },
+  "optical_ior": 1.56,
+  "subsurface_mean_free_path_mm": 0.85
+}
